@@ -1,0 +1,14 @@
+c:\Users\nazar\Desktop\lesson8\bin\Debug\net9.0\lesson8.exe
+C:\Users\nazar\Desktop\lesson8\bin\Debug\net9.0\lesson8.deps.json
+C:\Users\nazar\Desktop\lesson8\bin\Debug\net9.0\lesson8.runtimeconfig.json
+c:\Users\nazar\Desktop\lesson8\bin\Debug\net9.0\lesson8.dll
+c:\Users\nazar\Desktop\lesson8\bin\Debug\net9.0\lesson8.pdb
+c:\Users\nazar\Desktop\lesson8\obj\Debug\net9.0\lesson8.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\nazar\Desktop\lesson8\obj\Debug\net9.0\lesson8.AssemblyInfoInputs.cache
+c:\Users\nazar\Desktop\lesson8\obj\Debug\net9.0\lesson8.AssemblyInfo.cs
+c:\Users\nazar\Desktop\lesson8\obj\Debug\net9.0\lesson8.csproj.CoreCompileInputs.cache
+c:\Users\nazar\Desktop\lesson8\obj\Debug\net9.0\lesson8.dll
+c:\Users\nazar\Desktop\lesson8\obj\Debug\net9.0\refint\lesson8.dll
+c:\Users\nazar\Desktop\lesson8\obj\Debug\net9.0\lesson8.pdb
+C:\Users\nazar\Desktop\lesson8\obj\Debug\net9.0\lesson8.genruntimeconfig.cache
+C:\Users\nazar\Desktop\lesson8\obj\Debug\net9.0\ref\lesson8.dll
